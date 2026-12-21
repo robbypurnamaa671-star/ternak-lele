@@ -1,0 +1,178 @@
+import type { ProblemGuide } from './types';
+
+/**
+ * Pustaka Masalah & Solusi (troubleshooting). Langkah-langkah di sini adalah
+ * tindakan awal yang aman dan umum, bukan diagnosis atau resep pengobatan.
+ */
+export const PROBLEMS: ProblemGuide[] = [
+  {
+    id: 'tidak-mau-makan',
+    title: 'Ikan tidak mau makan',
+    symptoms: ['Pelet mengapung lama tidak disambar', 'Ikan diam di dasar atau sudut kolam', 'Respons makan jauh lebih lambat dari biasanya'],
+    causes: ['Suhu air turun (misalnya setelah hujan atau cuaca dingin)', 'Kualitas air memburuk: oksigen rendah, amonia tinggi, air berbau', 'Ikan stres setelah sortir, panen sebagian, atau pengangkutan', 'Perubahan jenis atau ukuran pakan secara mendadak', 'Pakan rusak, berjamur, atau ukurannya tidak sesuai', 'Ikan sedang sakit'],
+    checks: ['Ukur suhu air dan bandingkan dengan hari sebelumnya', 'Periksa warna dan bau air; ukur pH, amonia, atau DO bila ada alat', 'Periksa kondisi pakan (bau, jamur, tanggal kedaluwarsa)', 'Amati tubuh ikan: luka, bercak, perut kembung', 'Ingat kembali kegiatan 1–2 hari terakhir (sortir, ganti pakan, ganti air)'],
+    firstSteps: ['Hentikan atau kurangi pakan sementara dan angkat sisa pakan', 'Ganti air sebagian secara bertahap bila air bermasalah', 'Tambah aerasi bila tersedia', 'Kembalikan ke pakan yang biasa dimakan bila baru berganti pakan', 'Mulai beri pakan lagi sedikit demi sedikit saat ikan kembali responsif'],
+    prevention: ['Jaga jadwal pakan dan ganti pakan secara bertahap', 'Pantau kualitas air secara rutin', 'Simpan pakan di tempat kering dan tertutup', 'Kurangi pakan saat cuaca dingin atau hujan panjang'],
+    whenExpert: ['Nafsu makan tidak kembali setelah 2–3 hari meski air sudah diperbaiki', 'Disertai kematian yang terus bertambah', 'Terlihat luka atau gejala penyakit pada banyak ikan'],
+  },
+  {
+    id: 'air-berbau',
+    title: 'Air kolam berbau',
+    symptoms: ['Bau busuk atau menyengat dari kolam', 'Air berwarna gelap atau hijau pekat', 'Muncul busa yang tidak cepat hilang'],
+    causes: ['Sisa pakan dan kotoran menumpuk lalu membusuk', 'Pakan berlebih', 'Kepadatan terlalu tinggi untuk sistem yang ada', 'Penggantian air kurang', 'Ada ikan mati yang belum diangkat'],
+    checks: ['Periksa dasar dan sudut kolam untuk sisa pakan atau ikan mati', 'Bandingkan jumlah pakan beberapa hari terakhir dengan biasanya', 'Ukur amonia/nitrit bila ada test kit', 'Amati perilaku ikan (menggantung di permukaan?)'],
+    firstSteps: ['Angkat ikan mati dan sisa pakan', 'Kurangi pakan sementara', 'Buang air dari dasar kolam dan ganti sebagian secara bertahap', 'Tambah aerasi bila ada'],
+    prevention: ['Hitung pakan berdasarkan biomassa dari sampling', 'Buang lumpur secara berkala', 'Jaga kepadatan sesuai kemampuan pengelolaan air', 'Jadwalkan penggantian air rutin'],
+    whenExpert: ['Bau tidak berkurang setelah penggantian air beberapa kali', 'Diikuti kematian ikan dalam jumlah banyak'],
+  },
+  {
+    id: 'naik-ke-permukaan',
+    title: 'Ikan sering naik ke permukaan',
+    symptoms: ['Banyak ikan menggantung atau megap-megap di permukaan, terutama pagi hari', 'Ikan bergerombol di dekat aliran air masuk atau aerator'],
+    causes: ['Oksigen terlarut rendah, terutama menjelang subuh', 'Plankton berlebihan (air hijau pekat) setelah cuaca mendung', 'Kepadatan biomassa terlalu tinggi', 'Aerator mati atau kurang', 'Kualitas air memburuk (amonia/nitrit tinggi)'],
+    checks: ['Periksa aerator dan listrik', 'Ukur DO bila ada alat; amati pada pagi hari', 'Periksa warna dan bau air', 'Bandingkan perkiraan biomassa dengan ukuran kolam'],
+    firstSteps: ['Hidupkan atau tambah aerasi', 'Tambahkan air baru secara bertahap', 'Hentikan pakan sementara sampai ikan tenang', 'Angkat sisa pakan dan kotoran', 'Kurangi kepadatan dengan memindahkan sebagian ikan bila memungkinkan'],
+    prevention: ['Gunakan aerasi untuk kolam padat', 'Jangan menebar melebihi kemampuan mengelola air', 'Jaga warna air tidak terlalu pekat', 'Siapkan cadangan listrik untuk sistem yang bergantung aerasi'],
+    whenExpert: ['Ikan tetap megap-megap meski aerasi dan air sudah diperbaiki', 'Mulai ada ikan mati dalam jumlah banyak'],
+  },
+  {
+    id: 'tumbuh-tidak-merata',
+    title: 'Ikan tumbuh tidak merata',
+    symptoms: ['Hasil sampling menunjukkan ukuran sangat beragam', 'Sebagian ikan jauh lebih besar dari yang lain'],
+    causes: ['Benih awal tidak seragam atau dari sumber berbeda', 'Pakan kurang sehingga ikan dominan makan lebih banyak', 'Kepadatan tinggi', 'Belum pernah sortir'],
+    checks: ['Lakukan sampling dan perhatikan rentang ukuran', 'Periksa takaran pakan dibanding biomassa', 'Periksa apakah pakan tersebar merata saat diberikan'],
+    firstSteps: ['Lakukan sortir dan pisahkan menurut ukuran', 'Tebar pakan di beberapa titik agar ikan kecil kebagian', 'Sesuaikan ukuran pelet dengan kelompok ukuran'],
+    prevention: ['Beli benih seragam dari satu sumber terpercaya', 'Sortir secara berkala', 'Beri pakan cukup dengan jadwal teratur'],
+    whenExpert: ['Pertumbuhan seluruh kolam terhambat meski pakan dan air sudah baik'],
+  },
+  {
+    id: 'saling-memangsa',
+    title: 'Ikan saling memangsa',
+    symptoms: ['Ada ikan dengan luka gigitan di ekor atau tubuh', 'Populasi saat dihitung jauh lebih sedikit dari catatan tanpa banyak ikan mati terlihat'],
+    causes: ['Perbedaan ukuran besar dalam satu kolam', 'Pakan kurang atau terlambat', 'Kepadatan tinggi'],
+    checks: ['Sampling untuk melihat keragaman ukuran', 'Periksa jadwal dan takaran pakan', 'Hitung ulang ikan bila memungkinkan dan bandingkan dengan catatan'],
+    firstSteps: ['Sortir dan pisahkan ikan besar dari yang kecil', 'Pastikan pakan cukup dan diberikan teratur', 'Lakukan koreksi populasi di aplikasi bila hitungan berbeda'],
+    prevention: ['Tebar benih seragam', 'Sortir berkala', 'Jangan menunda panen ikan yang sudah besar'],
+    whenExpert: ['Kanibalisme tetap tinggi meski sudah disortir dan pakan cukup'],
+  },
+  {
+    id: 'banyak-ikan-mati',
+    title: 'Banyak ikan mati',
+    symptoms: ['Ikan mati ditemukan setiap hari atau dalam jumlah besar sekaligus', 'Ikan yang masih hidup terlihat lemas'],
+    causes: ['Kualitas air memburuk drastis (oksigen anjlok, amonia/nitrit tinggi)', 'Perubahan suhu ekstrem', 'Penyakit infeksi', 'Keracunan (misalnya pestisida terbawa air, bahan kimia)', 'Aerator mati pada sistem padat tebar', 'Stres berat setelah penanganan'],
+    checks: ['Hitung dan catat jumlah ikan mati per hari', 'Periksa air: suhu, warna, bau; ukur parameter bila ada alat', 'Periksa sumber air dan kemungkinan pencemaran', 'Amati gejala pada ikan mati dan yang masih hidup (luka, warna, perut)', 'Periksa listrik dan aerator'],
+    firstSteps: ['Angkat ikan mati secepatnya dan buang/kubur jauh dari kolam', 'Hentikan pakan sementara', 'Ganti air sebagian secara bertahap dengan air yang jelas bersih', 'Tambah aerasi', 'Pisahkan ikan yang terlihat sakit bila memungkinkan', 'Jangan memindahkan ikan dari kolam bermasalah ke kolam sehat'],
+    prevention: ['Pantau kualitas air dan perilaku ikan setiap hari', 'Jaga kepadatan sesuai kemampuan', 'Biosekuriti: alat terpisah, ikan baru diamati dulu', 'Lindungi kolam dari aliran air tercemar'],
+    whenExpert: ['Kematian berlanjut lebih dari 1–2 hari', 'Kematian mendadak dalam jumlah besar', 'Terlihat gejala penyakit pada banyak ikan', 'Dicurigai keracunan'],
+  },
+  {
+    id: 'air-keruh',
+    title: 'Air terlalu keruh',
+    symptoms: ['Air coklat pekat atau berlumpur', 'Dasar kolam tidak terlihat sama sekali'],
+    causes: ['Partikel tanah dari dinding/dasar kolam tanah atau aliran air hujan', 'Sisa pakan dan kotoran teraduk', 'Aktivitas ikan mengaduk lumpur di dasar'],
+    checks: ['Perhatikan apakah kekeruhan terjadi setelah hujan', 'Periksa dinding dan pematang yang longsor', 'Periksa penumpukan lumpur di dasar'],
+    firstSteps: ['Buang lumpur dari dasar kolam', 'Ganti air sebagian dengan air bersih secara bertahap', 'Kurangi pakan bila banyak sisa pakan'],
+    prevention: ['Perbaiki pematang dan tanam rumput penahan erosi', 'Buat saluran agar air hujan dari tanah sekitar tidak masuk kolam', 'Bersihkan dasar kolam secara berkala'],
+    whenExpert: ['Kekeruhan disertai kematian atau ikan terlihat sulit bernapas'],
+  },
+  {
+    id: 'pakan-habis-lambat-tumbuh',
+    title: 'Pakan cepat habis tetapi pertumbuhan lambat',
+    symptoms: ['Konsumsi pakan tinggi', 'Berat rata-rata dari sampling naik lambat', 'FCR tinggi'],
+    causes: ['Pakan terbuang (tenggelam tidak termakan, terbawa arus)', 'Pakan berkualitas rendah atau tidak sesuai fase', 'Kualitas air buruk sehingga ikan tidak memanfaatkan pakan optimal', 'Populasi sebenarnya lebih sedikit dari catatan (kanibalisme) sehingga perhitungan tidak akurat', 'Ikan sakit atau ada parasit'],
+    checks: ['Bandingkan total pakan dengan pertambahan biomassa (FCR) di detail siklus', 'Amati apakah pelet benar-benar dimakan', 'Hitung ulang sampel populasi bila memungkinkan', 'Periksa label dan kondisi pakan', 'Periksa kualitas air'],
+    firstSteps: ['Tebar pakan perlahan dan hentikan saat respons melambat', 'Perbarui sampling dan hitung ulang takaran', 'Perbaiki kualitas air', 'Lakukan koreksi populasi bila diperlukan'],
+    prevention: ['Sampling rutin', 'Pilih pakan sesuai ukuran dan fase', 'Catat setiap pemberian pakan'],
+    whenExpert: ['Pertumbuhan tetap lambat setelah pakan dan air diperbaiki', 'Terlihat tanda penyakit atau parasit'],
+  },
+  {
+    id: 'perubahan-mendadak',
+    title: 'Kolam mengalami perubahan kondisi mendadak',
+    symptoms: ['Warna air berubah drastis dalam semalam', 'Ikan tiba-tiba menggantung di permukaan atau berhenti makan', 'Bau air berubah tiba-tiba'],
+    causes: ['Hujan deras yang mengubah suhu dan pH', 'Kematian massal plankton (air dari hijau menjadi coklat/jernih kemerahan)', 'Masuknya air tercemar', 'Gangguan listrik/aerator', 'Penambahan bahan tertentu ke kolam'],
+    checks: ['Catat waktu perubahan dan kejadian sebelumnya (hujan, listrik padam, penambahan bahan)', 'Ukur suhu, pH, dan parameter lain bila ada alat', 'Periksa sumber air masuk', 'Amati perilaku ikan'],
+    firstSteps: ['Hentikan pakan sementara', 'Tambah aerasi', 'Ganti air sebagian dengan air bersih secara bertahap', 'Hentikan pemasukan air dari sumber yang dicurigai tercemar'],
+    prevention: ['Pasang peneduh dan atap untuk mengurangi dampak hujan langsung', 'Siapkan listrik cadangan', 'Pantau air lebih sering saat musim pancaroba'],
+    whenExpert: ['Perubahan diikuti kematian ikan', 'Dicurigai pencemaran dari luar'],
+  },
+];
+
+/**
+ * Pusat informasi masalah kesehatan ikan. Tidak memberikan diagnosis pasti:
+ * setiap gejala bisa disebabkan banyak hal.
+ */
+export const HEALTH_ISSUES: ProblemGuide[] = [
+  {
+    id: 'ikan-lemas',
+    title: 'Ikan lemas',
+    symptoms: ['Gerakan lambat dan kurang responsif', 'Ikan diam di dasar atau sudut kolam', 'Tidak menghindar saat didekati'],
+    causes: ['Oksigen rendah atau kualitas air buruk', 'Suhu air terlalu rendah atau berubah mendadak', 'Stres setelah penanganan atau pengangkutan', 'Infeksi penyakit (perlu pemeriksaan untuk memastikan)'],
+    checks: ['Periksa suhu, warna, dan bau air; ukur parameter bila ada alat', 'Hitung berapa banyak ikan yang lemas', 'Amati tubuh ikan: luka, bercak, lendir berlebih'],
+    firstSteps: ['Perbaiki kualitas air: aerasi dan penggantian air sebagian', 'Kurangi pakan sementara', 'Pisahkan ikan yang sangat lemas bila memungkinkan', 'Catat perkembangan setiap hari'],
+    prevention: ['Pantau kualitas air rutin', 'Tangani ikan dengan hati-hati saat sortir/panen', 'Lakukan aklimatisasi saat tebar'],
+    whenExpert: ['Jumlah ikan lemas bertambah atau mulai banyak yang mati', 'Disertai luka atau perubahan fisik'],
+  },
+  {
+    id: 'nafsu-makan-turun',
+    title: 'Nafsu makan menurun',
+    symptoms: ['Pakan tersisa lebih banyak dari biasanya', 'Respons menyambar pakan melambat'],
+    causes: ['Suhu air turun', 'Kualitas air memburuk', 'Perubahan pakan mendadak', 'Stres atau awal penyakit'],
+    checks: ['Bandingkan dengan catatan pakan beberapa hari terakhir', 'Ukur suhu air', 'Periksa kondisi pakan', 'Amati perilaku dan tubuh ikan'],
+    firstSteps: ['Kurangi takaran dan angkat sisa pakan', 'Perbaiki kualitas air bila perlu', 'Kembalikan ke pakan yang biasa bila baru berganti'],
+    prevention: ['Jadwal pakan teratur', 'Ganti pakan bertahap', 'Pantau suhu dan cuaca'],
+    whenExpert: ['Nafsu makan tidak pulih dalam beberapa hari', 'Disertai kematian atau gejala fisik'],
+  },
+  {
+    id: 'muncul-ke-permukaan',
+    title: 'Ikan sering muncul ke permukaan',
+    symptoms: ['Banyak ikan menggantung di permukaan dalam waktu lama', 'Terlihat megap-megap, terutama pagi hari'],
+    causes: ['Oksigen terlarut rendah', 'Amonia atau nitrit tinggi', 'Kepadatan tinggi', 'Gangguan pada insang (perlu pemeriksaan ahli untuk memastikan)'],
+    checks: ['Periksa aerator', 'Ukur DO, amonia, nitrit bila ada alat', 'Periksa warna dan bau air'],
+    firstSteps: ['Tambah aerasi', 'Ganti air sebagian secara bertahap', 'Hentikan pakan sementara'],
+    prevention: ['Aerasi untuk kolam padat', 'Kepadatan sesuai kemampuan', 'Pengelolaan sisa pakan dan lumpur'],
+    whenExpert: ['Tidak membaik setelah air diperbaiki', 'Diikuti kematian'],
+  },
+  {
+    id: 'luka-tubuh',
+    title: 'Luka pada tubuh',
+    symptoms: ['Luka terbuka, borok, atau lecet pada kulit', 'Sirip atau ekor rusak/geripis'],
+    causes: ['Gigitan sesama ikan (kanibalisme)', 'Gesekan dengan dinding kasar atau alat saat penanganan', 'Infeksi sekunder pada luka', 'Kualitas air buruk memperparah luka'],
+    checks: ['Hitung ikan yang terluka', 'Periksa dinding kolam yang kasar atau benda tajam', 'Periksa keragaman ukuran ikan (kanibalisme)'],
+    firstSteps: ['Perbaiki kualitas air agar luka tidak memburuk', 'Pisahkan ikan dengan luka parah bila memungkinkan', 'Sortir bila penyebabnya kanibalisme', 'Tangani ikan lebih hati-hati'],
+    prevention: ['Sortir berkala', 'Haluskan dinding kolam', 'Gunakan alat yang tidak melukai ikan'],
+    whenExpert: ['Luka menyebar ke banyak ikan', 'Luka berbau, membusuk, atau disertai kematian'],
+  },
+  {
+    id: 'perubahan-warna',
+    title: 'Perubahan warna tubuh',
+    symptoms: ['Tubuh tampak pucat', 'Muncul bercak putih, merah, atau gelap', 'Warna lebih gelap dari biasanya'],
+    causes: ['Stres atau kualitas air buruk', 'Perubahan lingkungan seperti cahaya', 'Infeksi atau parasit (perlu pemeriksaan untuk memastikan)'],
+    checks: ['Catat jenis perubahan warna dan berapa banyak ikan yang mengalaminya', 'Periksa kualitas air', 'Foto ikan untuk dokumentasi'],
+    firstSteps: ['Perbaiki kualitas air', 'Kurangi pakan sementara', 'Pantau perkembangan setiap hari'],
+    prevention: ['Kualitas air stabil', 'Biosekuriti dasar'],
+    whenExpert: ['Bercak menyebar atau banyak ikan terdampak', 'Disertai luka, lemas, atau kematian'],
+  },
+  {
+    id: 'berenang-tidak-normal',
+    title: 'Perilaku berenang tidak normal',
+    symptoms: ['Berenang miring, berputar, atau terbalik', 'Menggosokkan tubuh ke dinding kolam', 'Melompat-lompat tidak wajar'],
+    causes: ['Kualitas air buruk', 'Parasit pada kulit atau insang (perlu pemeriksaan untuk memastikan)', 'Gangguan keseimbangan akibat penyakit', 'Keracunan'],
+    checks: ['Periksa kualitas air dan sumber air', 'Amati berapa banyak ikan yang menunjukkan perilaku ini', 'Periksa kemungkinan bahan kimia masuk ke kolam'],
+    firstSteps: ['Perbaiki kualitas air dengan penggantian bertahap', 'Pisahkan ikan yang berperilaku aneh bila memungkinkan', 'Hentikan pemasukan air dari sumber yang dicurigai'],
+    prevention: ['Pantau air rutin', 'Lindungi kolam dari pencemaran'],
+    whenExpert: ['Banyak ikan menunjukkan perilaku ini', 'Dicurigai keracunan atau parasit'],
+  },
+  {
+    id: 'kematian-mendadak',
+    title: 'Kematian mendadak',
+    symptoms: ['Banyak ikan mati dalam waktu singkat', 'Sebelumnya tidak terlihat tanda sakit yang jelas'],
+    causes: ['Oksigen anjlok (misalnya aerator mati atau plankton mati massal)', 'Perubahan suhu atau pH ekstrem', 'Keracunan dari sumber air atau bahan kimia', 'Penyakit akut'],
+    checks: ['Catat waktu kejadian dan jumlah ikan mati', 'Periksa listrik/aerator', 'Periksa perubahan cuaca dan sumber air', 'Ukur parameter air bila ada alat'],
+    firstSteps: ['Angkat ikan mati secepatnya', 'Tambah aerasi dan ganti air sebagian dengan air bersih', 'Hentikan pakan', 'Jangan memindahkan ikan ke kolam lain sebelum penyebab diketahui', 'Simpan beberapa ikan yang baru mati di tempat dingin bila ahli akan memeriksa'],
+    prevention: ['Listrik cadangan untuk sistem padat', 'Pemantauan harian', 'Perlindungan sumber air'],
+    whenExpert: ['Segera hubungi penyuluh perikanan atau laboratorium kesehatan ikan setempat'],
+  },
+];
+
+export const HEALTH_DISCLAIMER =
+  'Informasi ini adalah panduan langkah awal yang aman, bukan diagnosis. Gejala yang sama bisa disebabkan oleh banyak hal. Untuk masalah serius, hubungi penyuluh perikanan, dinas perikanan, atau tenaga kesehatan ikan setempat. Jangan menggunakan antibiotik, pestisida, atau bahan kimia tanpa anjuran tenaga ahli.';

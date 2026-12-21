@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Siluet ikan lele putih: ikon kecil notifikasi dan ikon launcher bertema (monokrom) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="#FFFFFF">
+    <!-- badan dan ekor -->
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M4.5,11.2C6.8,8.3 12.6,7.2 16.4,9.1L19.6,6.9L19.6,15.1L16.4,12.9C12.6,14.8 6.8,13.9 4.5,12.6Z" />
+    <!-- sungut -->
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M4.9,12.1L2.2,14.6L2.8,15.2L5.5,12.7Z" />
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M4.8,11.4L2.0,10.6L1.8,11.4L4.6,12.2Z" />
+    <!-- riak air -->
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M3,17.6Q6,16.3 9,17.6Q12,18.9 15,17.6Q18,16.3 21,17.6L21,18.9Q18,17.6 15,18.9Q12,20.2 9,18.9Q6,17.6 3,18.9Z" />
+</vector>
